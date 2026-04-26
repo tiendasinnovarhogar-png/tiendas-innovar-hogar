@@ -36,7 +36,7 @@ git init
 git add .
 git commit -m "feat: sitio web inicial Tiendas Innovar Hogar"
 git branch -M main
-git remote add origin https://github.com/TU_USUARIO/tiendas-innovar-hogar.git
+git remote add origin https://github.com/tiendasinnovarhogar-png/tiendas-innovar-hogar.git
 git push -u origin main
 ```
 

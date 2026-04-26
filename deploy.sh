@@ -6,7 +6,7 @@
 set -e
 
 DEPLOY_DIR="/var/www/CODE-PC-VPS"
-REPO_URL="https://github.com/TU_USUARIO/TU_REPOSITORIO.git"
+REPO_URL="https://github.com/tiendasinnovarhogar-png/tiendas-innovar-hogar.git"
 BRANCH="main"
 
 echo "========================================"
