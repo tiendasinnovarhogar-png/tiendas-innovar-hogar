@@ -1,0 +1,52 @@
+name: Deploy to VPS
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    name: Deploy a producción
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout código
+        uses: actions/checkout@v4
+
+      - name: Desplegar al VPS via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host:     ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key:      ${{ secrets.VPS_SSH_KEY }}
+          port:     22
+          script: |
+            set -e
+
+            DEPLOY_DIR="/var/www/CODE-PC-VPS"
+            BRANCH="main"
+
+            echo "=== Deploy iniciado: $(date) ==="
+
+            if [ -d "$DEPLOY_DIR/.git" ]; then
+              cd "$DEPLOY_DIR"
+              git fetch origin
+              git reset --hard origin/$BRANCH
+            else
+              git clone -b $BRANCH https://github.com/${{ github.repository }}.git "$DEPLOY_DIR"
+              cd "$DEPLOY_DIR"
+            fi
+
+            chown -R www-data:www-data "$DEPLOY_DIR" 2>/dev/null || true
+            systemctl reload nginx 2>/dev/null || true
+
+            echo "=== Deploy completado exitosamente ==="
+
+      - name: Notificación de éxito
+        if: success()
+        run: echo "✅ Sitio desplegado correctamente en http://57.128.197.97"
+
+      - name: Notificación de fallo
+        if: failure()
+        run: echo "❌ El deploy falló. Revisar logs arriba."

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tiendas Innovar Hogar - Muebles y decoración para tu hogar. Calidad, estilo y confort en cada rincón." />
+  <title>Tiendas Innovar Hogar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">
+        <span class="logo-icon">🏠</span>
+        <span class="logo-text">Innovar <strong>Hogar</strong></span>
+      </a>
+      <nav class="navbar__links">
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#contacto" class="btn btn--primary">Cotizar ahora</a>
+      <button class="navbar__burger" aria-label="Menú" onclick="toggleMenu()">☰</button>
+    </div>
+    <nav class="navbar__mobile" id="mobileMenu">
+      <a href="#productos" onclick="toggleMenu()">Productos</a>
+      <a href="#nosotros" onclick="toggleMenu()">Nosotros</a>
+      <a href="#servicios" onclick="toggleMenu()">Servicios</a>
+      <a href="#contacto" onclick="toggleMenu()">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__content">
+      <p class="hero__tag">Nueva colección 2025</p>
+      <h1 class="hero__title">Tu hogar,<br /><span class="accent">redefinido.</span></h1>
+      <p class="hero__subtitle">Muebles y decoración de alta calidad que transforman cada espacio en un lugar especial.</p>
+      <div class="hero__actions">
+        <a href="#productos" class="btn btn--primary btn--lg">Ver catálogo</a>
+        <a href="#nosotros" class="btn btn--ghost btn--lg">Conocer más</a>
+      </div>
+    </div>
+    <div class="hero__bg"></div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat">
+        <span class="stat__number">+2,500</span>
+        <span class="stat__label">Clientes satisfechos</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number">+300</span>
+        <span class="stat__label">Productos disponibles</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number">12</span>
+        <span class="stat__label">Años de experiencia</span>
+      </div>
+      <div class="stat">
+        <span class="stat__number">5★</span>
+        <span class="stat__label">Calificación promedio</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="section" id="productos">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__tag">Catálogo</p>
+        <h2 class="section__title">Nuestros productos</h2>
+        <p class="section__subtitle">Diseños modernos y clásicos para cada estilo de vida.</p>
+      </div>
+      <div class="products__grid">
+
+        <div class="product-card">
+          <div class="product-card__img product-card__img--sala">
+            <span class="product-card__badge">Popular</span>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__cat">Sala</p>
+            <h3 class="product-card__name">Sofás y Salas</h3>
+            <p class="product-card__desc">Confort y elegancia para tu espacio de descanso.</p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Cotizar</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__img product-card__img--comedor"></div>
+          <div class="product-card__body">
+            <p class="product-card__cat">Comedor</p>
+            <h3 class="product-card__name">Comedores</h3>
+            <p class="product-card__desc">Mesas y sillas que unen a la familia en cada comida.</p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Cotizar</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__img product-card__img--cuarto">
+            <span class="product-card__badge product-card__badge--new">Nuevo</span>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__cat">Dormitorio</p>
+            <h3 class="product-card__name">Camas y Recámaras</h3>
+            <p class="product-card__desc">Tu descanso merece el mejor ambiente.</p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Cotizar</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__img product-card__img--deco"></div>
+          <div class="product-card__body">
+            <p class="product-card__cat">Decoración</p>
+            <h3 class="product-card__name">Accesorios y Decor</h3>
+            <p class="product-card__desc">Los detalles que dan vida y personalidad a tu hogar.</p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Cotizar</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__img product-card__img--oficina"></div>
+          <div class="product-card__body">
+            <p class="product-card__cat">Oficina</p>
+            <h3 class="product-card__name">Muebles de Oficina</h3>
+            <p class="product-card__desc">Productividad y estilo en tu espacio de trabajo.</p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Cotizar</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card__img product-card__img--outdoor"></div>
+          <div class="product-card__body">
+            <p class="product-card__cat">Exterior</p>
+            <h3 class="product-card__name">Muebles Exterior</h3>
+            <p class="product-card__desc">Para disfrutar el aire libre con todo el confort.</p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Cotizar</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="section section--alt" id="nosotros">
+    <div class="container about__grid">
+      <div class="about__visual">
+        <div class="about__img-block">
+          <div class="about__img about__img--main"></div>
+          <div class="about__img about__img--accent"></div>
+        </div>
+      </div>
+      <div class="about__text">
+        <p class="section__tag">Quiénes somos</p>
+        <h2 class="section__title">Más de una década creando hogares especiales</h2>
+        <p>En <strong>Tiendas Innovar Hogar</strong> creemos que cada espacio cuenta una historia. Desde 2013 ayudamos a nuestros clientes a transformar sus casas en hogares llenos de estilo, funcionalidad y calidez.</p>
+        <p>Trabajamos con los mejores fabricantes para garantizar calidad duradera, y nuestro equipo de asesores está siempre listo para guiarte en cada decisión.</p>
+        <ul class="about__list">
+          <li>✔ Asesoría personalizada sin costo</li>
+          <li>✔ Garantía en todos nuestros productos</li>
+          <li>✔ Entrega e instalación incluida</li>
+          <li>✔ Financiamiento disponible</li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary">Hablar con un asesor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__tag">Lo que ofrecemos</p>
+        <h2 class="section__title">Nuestros servicios</h2>
+      </div>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__icon">🎨</div>
+          <h3>Diseño de interiores</h3>
+          <p>Asesoría profesional para crear espacios funcionales y estéticamente atractivos.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🚚</div>
+          <h3>Entrega e instalación</h3>
+          <p>Llevamos y montamos tus muebles con cuidado y puntualidad garantizada.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">🔧</div>
+          <h3>Mantenimiento</h3>
+          <p>Servicio técnico para mantener tus muebles en perfecto estado por años.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon">💳</div>
+          <h3>Financiamiento</h3>
+          <p>Planes de pago flexibles para que equipes tu hogar sin preocupaciones.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__tag">Lo que dicen</p>
+        <h2 class="section__title">Clientes felices</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial">
+          <p class="testimonial__text">"Excelente atención y productos de primera calidad. Mi sala quedó espectacular. Sin duda volveré a comprar."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">M</div>
+            <div>
+              <strong>María González</strong>
+              <span>Bogotá, Colombia</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <p class="testimonial__text">"El servicio de instalación fue perfecto, muy profesionales. El comedor que compré es exactamente lo que buscaba."</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">C</div>
+            <div>
+              <strong>Carlos Ramírez</strong>
+              <span>Medellín, Colombia</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <p class="testimonial__text">"Los asesores me ayudaron a elegir los muebles perfectos para mi apartamento pequeño. ¡Quedó increíble!"</p>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">L</div>
+            <div>
+              <strong>Laura Martínez</strong>
+              <span>Cali, Colombia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="section__tag">Contáctanos</p>
+        <h2 class="section__title">¿Listo para transformar tu hogar?</h2>
+        <p>Escríbenos o visítanos. Con gusto te asesoraremos sin ningún compromiso.</p>
+        <ul class="contact__list">
+          <li>
+            <span class="contact__icon">📍</span>
+            <div><strong>Dirección</strong><br />Calle Principal #123, Colombia</div>
+          </li>
+          <li>
+            <span class="contact__icon">📞</span>
+            <div><strong>Teléfono</strong><br />+57 300 000 0000</div>
+          </li>
+          <li>
+            <span class="contact__icon">✉️</span>
+            <div><strong>Email</strong><br />tiendasinnovarhogar@gmail.com</div>
+          </li>
+          <li>
+            <span class="contact__icon">🕐</span>
+            <div><strong>Horario</strong><br />Lun – Sáb: 9:00am – 7:00pm</div>
+          </li>
+        </ul>
+      </div>
+      <div class="contact__form-wrap">
+        <form class="contact__form" onsubmit="handleSubmit(event)">
+          <div class="form__group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Tu nombre" required />
+          </div>
+          <div class="form__group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" placeholder="tu@correo.com" required />
+          </div>
+          <div class="form__group">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" placeholder="+57 300 000 0000" />
+          </div>
+          <div class="form__group">
+            <label for="mensaje">¿En qué te podemos ayudar?</label>
+            <textarea id="mensaje" rows="4" placeholder="Cuéntanos sobre los muebles que buscas..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar consulta</button>
+          <p class="form__note" id="formMsg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="navbar__logo">
+          <span class="logo-icon">🏠</span>
+          <span class="logo-text">Innovar <strong>Hogar</strong></span>
+        </a>
+        <p>Transformando casas en hogares desde 2013.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegación</h4>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer__links">
+        <h4>Síguenos</h4>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Tiendas Innovar Hogar. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('open');
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      const msg = document.getElementById('formMsg');
+      msg.textContent = '✔ ¡Mensaje enviado! Te contactaremos pronto.';
+      msg.style.color = '#2e7d32';
+      e.target.reset();
+    }
+
+    // Smooth scroll offset for fixed navbar
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          window.scrollTo({ top: target.offsetTop - 70, behavior: 'smooth' });
+        }
+      });
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(el => {
+        if (el.isIntersecting) el.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.product-card, .service-card, .testimonial, .stat').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>

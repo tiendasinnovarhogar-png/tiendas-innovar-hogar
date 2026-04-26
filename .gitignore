@@ -1,0 +1,10 @@
+# Claude Code local settings (personales, no van al repo)
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editores
+*.swp
+.vscode/
